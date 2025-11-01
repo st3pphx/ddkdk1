@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews Firebase</title>
+  <link rel="stylesheet" href="style.css">
+
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+
+<body>
+
+  <h1>Scrie un review</h1>
+
+  <input type="text" id="userName" placeholder="Numele tău"><br>
+  <textarea id="reviewText" placeholder="Scrie review-ul aici..." rows="4"></textarea><br>
+  <button id="submitBtn">Trimite review</button>
+
+  <h2>Review-uri:</h2>
+  <div id="reviewsList"></div>
+
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDJ4qJan-jCZ1dLiL_dGaerHGZvfRxy7zA",
+    authDomain: "review1-6870d.firebaseapp.com",
+    projectId: "review1-6870d",
+    storageBucket: "review1-6870d.firebasestorage.app",
+    messagingSenderId: "1049728430064",
+    appId: "1:1049728430064:web:d95a21be8200c9d2cb7735",
+    measurementId: "G-J9H981DQ1C"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
+</body>
+</html>
